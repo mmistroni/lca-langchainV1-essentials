@@ -9,3 +9,4 @@ langchain-mcp-adapters
 langchain-google-genai
 grandalf
 pypdf
+docx2txt
